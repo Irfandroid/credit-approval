@@ -28,4 +28,4 @@ pytest -q
 | Rejected rate among approved | 7.9% |
 | Missing income | 6% of rows |
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.

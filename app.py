@@ -19,7 +19,7 @@ import credit_model  # noqa: E402
 import ui  # noqa: E402
 import weblab  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-credit-approval"
+REPO = "https://github.com/Irfandroid/credit-approval"
 FIELDS = [
     {"name": "income", "label": "Income (USD)", "value": 27000, "min": 0},
     {"name": "employment_years", "label": "Employment years", "value": 4, "min": 0, "step": 0.5},
